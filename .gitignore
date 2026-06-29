@@ -1,0 +1,48 @@
+# Java compiled files
+*.class
+
+# Packaged files
+*.jar
+*.war
+*.ear
+
+# Serialized application data
+sms_data.ser
+
+# Log files
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+
+# Generated CSV exports
+*.csv
